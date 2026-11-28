@@ -35,14 +35,16 @@ van szükségem tőled**, a leírás megmondja, hogyan találod meg.
 
 ### 1. Python telepítése
 1. Nyisd meg a https://www.python.org/downloads/windows/ oldalt, és töltsd le a legújabb
-   **Python 3.12** vagy **3.13** „Windows installer (64-bit)” telepítőt.
+   legfrissebb **Python 3.14.x** kiadás „Windows installer (64-bit)” telepítőjét.
+   (A 3.13 legújabb javításaihoz már nincs telepítő, csak forráskód – azokat hagyd ki.
+   A 3.15-höz előfordulhat, hogy egyes csomagok még nem készültek el.)
 2. Indítsd el. **Az első képernyőn pipáld be az „Add python.exe to PATH” négyzetet!**
    Utána kattints az **Install Now** gombra.
 3. Ellenőrzés: nyomd le a `Win + R` gombot, írd be: `cmd`, majd Enter. A fekete ablakba írd be:
    ```
    python --version
    ```
-   Ha valami ilyesmit látsz: `Python 3.12.x`, akkor jó.
+   Ha valami ilyesmit látsz: `Python 3.14.x`, akkor jó.
 
 ### 2. Az app letöltése
 * Ha GitHubról töltöd le: **Code → Download ZIP**, majd csomagold ki például ide:

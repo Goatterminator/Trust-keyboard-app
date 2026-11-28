@@ -34,7 +34,7 @@ van szükségem tőled**, a leírás megmondja, hogyan találod meg.
 ## Telepítés lépésről lépésre (kezdőknek)
 
 ### 1. Python telepítése
-1. Nyisd meg a https://www.python.org/downloads/windows/ oldalt, és töltsd le a legújabb
+1. Nyisd meg a https://www.python.org/downloads/windows/ oldalt, és töltsd le a
    legfrissebb **Python 3.14.x** kiadás „Windows installer (64-bit)” telepítőjét.
    (A 3.13 legújabb javításaihoz már nincs telepítő, csak forráskód – azokat hagyd ki.
    A 3.15-höz előfordulhat, hogy egyes csomagok még nem készültek el.)

@@ -1,0 +1,5 @@
+# Az app futtatásához
+pystray==0.19.5
+Pillow>=10.0
+# Csak a LED-felderítő szkripthez (eszkozok/hid_felderites.py)
+hidapi>=0.14
